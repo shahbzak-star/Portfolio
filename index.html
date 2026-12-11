@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shahbaz Khan | Senior SQA Engineer</title>
+  <meta name="description" content="Shahbaz Khan — Senior SQA Engineer in Islamabad, Pakistan, with hands-on experience in end-to-end manual and regression testing across fintech, banking and SaaS products, now building AI agents and automation for software testing." />
+  <meta name="author" content="Shahbaz Khan" />
+  <link rel="canonical" href="https://shahbzak-star.github.io/Portfolio/" />
+  <meta property="og:url" content="https://shahbzak-star.github.io/Portfolio/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shahbaz Khan | Senior SQA Engineer" />
+  <meta property="og:description" content="Senior SQA Engineer — end-to-end manual testing, regression and AI-powered test automation for fintech, banking and SaaS platforms." />
+  <meta property="og:image" content="https://shahbzak-star.github.io/Portfolio/Shahbaz_profile.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/jpeg" href="Shahbaz_profile.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════ CANVAS BACKGROUND ═══════════════════════════ -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-name">SK.QA</span>
+        <span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#expertise" class="nav-link">Expertise</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Open to Senior QA opportunities
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-greeting">Hi, I'm</span>
+        <span class="hero-name" id="hero-name">Shahbaz Khan</span>
+      </h1>
+      <div class="hero-roles">
+        <span class="role-static">I specialize in </span>
+        <span class="role-dynamic" id="role-dynamic"></span>
+        <span class="role-cursor">|</span>
+      </div>
+      <p class="hero-description" id="hero-description">
+        Detail-oriented Senior SQA Engineer with strong expertise in SDLC and STLC and a passion for improving software quality and user experience. I deliver high-quality, defect-free software through effective testing strategies across fintech, banking and SaaS platforms — and I now use AI tools and agentic workflows to make testing faster and smarter.
+      </p>
+      <div class="hero-actions">
+        <a href="#experience" class="btn btn-primary">
+          <i class="fas fa-briefcase"></i> View Experience
+        </a>
+        <a href="QA%20CV%20Updated.pdf" download="Shahbaz_Khan_CV.pdf" class="btn btn-secondary" id="resume-btn">
+          <i class="fas fa-file-alt"></i> Download CV
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-target="6">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Years in QA</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="5">0</span>
+          <span class="stat-label">Organizations</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="2">0</span>
+          <span class="stat-label">Master's Degrees</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-container">
+        <div class="avatar-ring ring-1"></div>
+        <div class="avatar-ring ring-2"></div>
+        <div class="avatar-ring ring-3"></div>
+        <div class="avatar-img-wrap">
+          <img src="Shahbaz_profile.jpg" alt="Shahbaz Khan — Senior SQA Engineer" width="400" height="400" fetchpriority="high" class="avatar-img" id="avatar-img" onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex'" />
+          <div class="avatar-fallback" id="avatar-fallback">
+            <i class="fas fa-user"></i>
+          </div>
+        </div>
+        <div class="avatar-badge ab-1"><i class="fas fa-bug"></i></div>
+        <div class="avatar-badge ab-2"><i class="fas fa-check-double"></i></div>
+        <div class="avatar-badge ab-3"><i class="fas fa-clipboard-check"></i></div>
+        <div class="avatar-badge ab-4"><i class="fas fa-robot"></i></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <a href="#about" class="scroll-indicator">
+        <span>Scroll Down</span>
+        <i class="fas fa-chevron-down"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="highlight">Me</span></h2>
+        <p class="section-subtitle">A brief introduction to my journey in Software Quality Assurance</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p id="about-p1">
+            I'm a Senior SQA Engineer based in Islamabad, Pakistan, currently working at Dependibot Solutions. I analyze requirements, design detailed test cases and test data, and perform end-to-end testing to make sure applications are functional, reliable and ready for release.
+          </p>
+          <p id="about-p2">
+            My background spans <strong>fintech, banking and SaaS</strong> — from payment and role-based access validation at Paysky (Cairo) and Emaan Financial Services, to agri-loan systems at Zarai Taraqiati Bank. Combined with an MS in Project Management, I bring a structured, process-driven approach to quality and close collaboration with developers, product owners and business teams. I also work on <strong>agentic AI and automation</strong> — using AI tools and building AI agents that support test design, execution and reporting.
+          </p>
+          <div class="about-info-grid">
+            <div class="info-item">
+              <span class="info-label"><i class="fas fa-map-marker-alt"></i> Location</span>
+              <span class="info-value" id="info-location">Islamabad, Pakistan</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label"><i class="fas fa-graduation-cap"></i> Education</span>
+              <span class="info-value" id="info-education">MS Project Management — COMSATS</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label"><i class="fas fa-envelope"></i> Email</span>
+              <span class="info-value" id="info-email">shahbaz.it1991@gmail.com</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label"><i class="fas fa-briefcase"></i> Status</span>
+              <span class="info-value available">Open to Opportunities</span>
+            </div>
+          </div>
+          <div class="research-focus about-interests">
+            <span><i class="fas fa-gamepad"></i> Gaming</span>
+            <span><i class="fas fa-plane"></i> Traveling</span>
+            <span><i class="fas fa-book-open"></i> Reading</span>
+            <span><i class="fas fa-baseball-bat-ball"></i> Cricket</span>
+          </div>
+          <div class="about-social">
+            <a href="https://www.linkedin.com/in/shahbaz-khan-10b220248" class="social-btn linkedin" id="link-linkedin" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="mailto:shahbaz.it1991@gmail.com" class="social-btn github" id="link-email"><i class="fas fa-envelope"></i> Email Me</a>
+          </div>
+        </div>
+        <div class="about-cards reveal">
+          <div class="about-card">
+            <div class="card-icon"><i class="fas fa-vial"></i></div>
+            <h3>Manual Testing</h3>
+            <p>End-to-end functional, regression, smoke and sanity testing to validate stability after every fix and release.</p>
+          </div>
+          <div class="about-card">
+            <div class="card-icon"><i class="fas fa-clipboard-list"></i></div>
+            <h3>Test Design</h3>
+            <p>Test plans, scenarios, test cases and test data with clear traceability back to requirements.</p>
+          </div>
+          <div class="about-card">
+            <div class="card-icon"><i class="fas fa-bug"></i></div>
+            <h3>Defect Management</h3>
+            <p>Logging, tracking, retesting and root-cause analysis, with active participation in defect triage meetings.</p>
+          </div>
+          <div class="about-card">
+            <div class="card-icon"><i class="fas fa-university"></i></div>
+            <h3>Fintech Domain</h3>
+            <p>Payment gateways, user authentication, role-based access, data accuracy and security validations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ EXPERTISE ═══════════════════════════ -->
+  <section id="expertise" class="section projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Do</span>
+        <h2 class="section-title">QA <span class="highlight">Expertise</span></h2>
+        <p class="section-subtitle">How I help teams ship reliable, defect-free software</p>
+      </div>
+      <div class="projects-grid" id="projects-grid">
+
+        <div class="project-card reveal featured">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-route"></i></div>
+          </div>
+          <div class="project-tag">Functional Testing</div>
+          <h3 class="project-title">End-to-End Manual Testing</h3>
+          <p class="project-desc">Analyze requirements and test complete user journeys and edge cases — including functional flows, API-level behaviour via the UI and conversational bot workflows.</p>
+          <div class="project-tech">
+            <span>Requirement Analysis</span><span>Edge Cases</span><span>Bot Workflows</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal featured">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-redo-alt"></i></div>
+          </div>
+          <div class="project-tag">Stability</div>
+          <h3 class="project-title">Regression, Smoke &amp; Sanity</h3>
+          <p class="project-desc">Validate system stability after fixes and new releases, with release validation so existing functionality keeps working as the product evolves.</p>
+          <div class="project-tech">
+            <span>Regression</span><span>Smoke</span><span>Sanity</span><span>Release Validation</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal featured">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-robot"></i></div>
+          </div>
+          <div class="project-tag">Agentic AI</div>
+          <h3 class="project-title">AI Agents for Software Testing</h3>
+          <p class="project-desc">Build AI agents that assist the QA lifecycle — generating test cases from requirements, exploring user flows, analyzing failures and drafting clear defect reports.</p>
+          <div class="project-tech">
+            <span>AI Agents</span><span>LLMs</span><span>Test Generation</span><span>Prompt Engineering</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal featured">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-cogs"></i></div>
+          </div>
+          <div class="project-tag">Automation</div>
+          <h3 class="project-title">AI-Powered Test Automation</h3>
+          <p class="project-desc">Use AI tools and automated workflows to cut repetitive QA effort — faster regression cycles, smarter test data and automated reporting.</p>
+          <div class="project-tech">
+            <span>Test Automation</span><span>AI Tools</span><span>Workflows</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-user-lock"></i></div>
+          </div>
+          <div class="project-tag">Fintech · Security</div>
+          <h3 class="project-title">Security &amp; Access Validation</h3>
+          <p class="project-desc">Ensure data accuracy, security validations and role-based access checks across payment and financial modules.</p>
+          <div class="project-tech">
+            <span>RBAC</span><span>Authentication</span><span>Payment Gateways</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-file-signature"></i></div>
+          </div>
+          <div class="project-tag">Process</div>
+          <h3 class="project-title">QA Documentation &amp; Process</h3>
+          <p class="project-desc">Improve testing documentation and processes, maintain traceability, and apply SDLC/STLC best practices within Agile/Scrum teams — reducing defects release over release.</p>
+          <div class="project-tech">
+            <span>SDLC</span><span>STLC</span><span>Agile / Scrum</span><span>Reporting</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ SKILLS ═══════════════════════════ -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Skills &amp; <span class="highlight">Tools</span></h2>
+        <p class="section-subtitle">Testing techniques, tools and domains I work with</p>
+      </div>
+      <div class="skills-tabs">
+        <button class="tab-btn active" data-tab="testing">Manual Testing</button>
+        <button class="tab-btn" data-tab="ai">AI &amp; Automation</button>
+        <button class="tab-btn" data-tab="tools">QA Tools</button>
+        <button class="tab-btn" data-tab="domain">Domain Expertise</button>
+        <button class="tab-btn" data-tab="process">Processes</button>
+        <button class="tab-btn" data-tab="languages">Languages</button>
+      </div>
+      <div class="skills-content">
+        <!-- Manual Testing -->
+        <div class="tab-panel active" id="tab-testing">
+          <div class="skill-pills">
+            <div class="skill-pill"><span class="pill-icon">📝</span><span>Test Case Design</span></div>
+            <div class="skill-pill"><span class="pill-icon">🗺️</span><span>Test Scenarios</span></div>
+            <div class="skill-pill"><span class="pill-icon">📋</span><span>Test Plans</span></div>
+            <div class="skill-pill"><span class="pill-icon">🔁</span><span>Regression Testing</span></div>
+            <div class="skill-pill"><span class="pill-icon">💨</span><span>Smoke &amp; Sanity Testing</span></div>
+            <div class="skill-pill"><span class="pill-icon">🐞</span><span>Defect Logging &amp; Tracking</span></div>
+            <div class="skill-pill"><span class="pill-icon">🔍</span><span>Root Cause Analysis</span></div>
+            <div class="skill-pill"><span class="pill-icon">🤖</span><span>Conversational Bot Testing</span></div>
+            <div class="skill-pill"><span class="pill-icon">🔌</span><span>API-level Testing (via UI)</span></div>
+          </div>
+        </div>
+        <!-- AI & Automation -->
+        <div class="tab-panel" id="tab-ai">
+          <div class="skill-pills">
+            <div class="skill-pill"><span class="pill-icon">🤖</span><span>AI Agents for Testing</span></div>
+            <div class="skill-pill"><span class="pill-icon">🧠</span><span>Agentic AI Workflows</span></div>
+            <div class="skill-pill"><span class="pill-icon">⚙️</span><span>Test Automation</span></div>
+            <div class="skill-pill"><span class="pill-icon">✨</span><span>AI-Assisted Test Case Generation</span></div>
+            <div class="skill-pill"><span class="pill-icon">💬</span><span>Prompt Engineering</span></div>
+            <div class="skill-pill"><span class="pill-icon">🛠️</span><span>AI Tools for QA</span></div>
+            <div class="skill-pill"><span class="pill-icon">🔄</span><span>Workflow Automation</span></div>
+          </div>
+        </div>
+        <!-- QA Tools -->
+        <div class="tab-panel" id="tab-tools">
+          <div class="skill-pills">
+            <div class="skill-pill"><span class="pill-icon">🧩</span><span>JIRA</span></div>
+            <div class="skill-pill"><span class="pill-icon az">Az</span><span>Azure DevOps</span></div>
+            <div class="skill-pill"><span class="pill-icon">🧪</span><span>TestRail</span></div>
+            <div class="skill-pill"><span class="pill-icon">📚</span><span>Confluence</span></div>
+            <div class="skill-pill"><span class="pill-icon">📊</span><span>MS Excel</span></div>
+          </div>
+        </div>
+        <!-- Domain Expertise -->
+        <div class="tab-panel" id="tab-domain">
+          <div class="skill-pills">
+            <div class="skill-pill"><span class="pill-icon">💳</span><span>Fintech Applications</span></div>
+            <div class="skill-pill"><span class="pill-icon">☁️</span><span>SaaS Platforms</span></div>
+            <div class="skill-pill"><span class="pill-icon">🏦</span><span>Banking Systems</span></div>
+            <div class="skill-pill"><span class="pill-icon">💸</span><span>Payment Gateways</span></div>
+            <div class="skill-pill"><span class="pill-icon">🔐</span><span>User Authentication</span></div>
+            <div class="skill-pill"><span class="pill-icon">🛡️</span><span>Role-Based Access</span></div>
+            <div class="skill-pill"><span class="pill-icon">🌾</span><span>Agri-Loan Systems</span></div>
+          </div>
+        </div>
+        <!-- Processes -->
+        <div class="tab-panel" id="tab-process">
+          <div class="skill-pills">
+            <div class="skill-pill"><span class="pill-icon">🔄</span><span>SDLC</span></div>
+            <div class="skill-pill"><span class="pill-icon">🧭</span><span>STLC</span></div>
+            <div class="skill-pill"><span class="pill-icon">🏃</span><span>Agile / Scrum</span></div>
+            <div class="skill-pill"><span class="pill-icon">📐</span><span>Requirement Analysis</span></div>
+            <div class="skill-pill"><span class="pill-icon">🏅</span><span>QA Best Practices</span></div>
+            <div class="skill-pill"><span class="pill-icon">🚀</span><span>Release Validation</span></div>
+            <div class="skill-pill"><span class="pill-icon">🗂️</span><span>Documentation &amp; Reporting</span></div>
+            <div class="skill-pill"><span class="pill-icon">🤝</span><span>Cross-Team Collaboration</span></div>
+            <div class="skill-pill"><span class="pill-icon">📅</span><span>Project Management</span></div>
+          </div>
+        </div>
+        <!-- Languages -->
+        <div class="tab-panel" id="tab-languages">
+          <div class="skill-bars">
+            <div class="skill-bar-item reveal-bar">
+              <div class="skill-bar-header">
+                <span><i class="fas fa-language"></i> English</span>
+                <span>Professional Working</span>
+              </div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item reveal-bar">
+              <div class="skill-bar-header">
+                <span><i class="fas fa-language"></i> Urdu</span>
+                <span>Native / Bilingual</span>
+              </div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="100"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ EXPERIENCE ═══════════════════════════ -->
+  <section id="experience" class="section experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Work <span class="highlight">Experience</span></h2>
+        <p class="section-subtitle">Where I've made an impact</p>
+      </div>
+      <div class="timeline" id="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="tl-role">Senior SQA Engineer <small>(On Site)</small></h3>
+                <span class="tl-company">Dependibot Solutions, Islamabad, Pakistan</span>
+              </div>
+              <span class="tl-date">July 2025 – Present</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Analyze requirements and perform end-to-end manual testing to ensure application functionality and reliability.</li>
+              <li>Prepare detailed test cases and test data, maintaining clear traceability with requirements.</li>
+              <li>Identify, report and retest defects while actively participating in defect triage meetings.</li>
+              <li>Execute regression and release validation testing.</li>
+              <li>Ensure compliance with SDLC and STLC best practices to deliver defect-free software.</li>
+              <li>Analyze functional, API-level (via UI) and conversational bot workflows to validate end-to-end user journeys and edge cases.</li>
+            </ul>
+            <div class="tl-tech">
+              <span>Manual Testing</span><span>Regression</span><span>Bot Testing</span><span>STLC</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="tl-role">Senior QA Engineer <small>(Remote)</small></h3>
+                <span class="tl-company">Paysky Fintech Company, Cairo, Egypt</span>
+              </div>
+              <span class="tl-date">April 2024 – June 2025</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Developed test plans and test cases for software applications.</li>
+              <li>Managed project work through Azure DevOps.</li>
+              <li>Successfully reduced the number of software defects and improved testing documentation and processes.</li>
+              <li>Ensured data accuracy, security validations and role-based access checks in fintech modules.</li>
+            </ul>
+            <div class="tl-tech">
+              <span>Azure DevOps</span><span>Test Plans</span><span>RBAC</span><span>Fintech</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="tl-role">Senior QA Engineer <small>(Remote)</small></h3>
+                <span class="tl-company">Emaan Financial Services, Karachi, Pakistan</span>
+              </div>
+              <span class="tl-date">May 2021 – April 2024</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Conducted regression, smoke and sanity testing to validate system stability after fixes and new releases.</li>
+              <li>Logged, tracked and verified defects using defect management tools, ensuring timely resolution with developers.</li>
+              <li>Collaborated closely with developers, product owners and business teams for high-quality, on-time releases.</li>
+              <li>Tested key features of software products and verified proper functioning and quality.</li>
+            </ul>
+            <div class="tl-tech">
+              <span>Regression</span><span>Smoke</span><span>Sanity</span><span>JIRA</span><span>Defect Tracking</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="tl-role">MIS / OG-III Officer <small>(On Site)</small></h3>
+                <span class="tl-company">Punjab Provincial Cooperative Bank, Rawalpindi, Pakistan</span>
+              </div>
+              <span class="tl-date">Aug 2017 – May 2021</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Handled general banking responsibilities as MIS Officer.</li>
+              <li>Met targets and deposits assigned by management and advised clients on bank products.</li>
+              <li>Worked in branches at different positions.</li>
+            </ul>
+            <div class="tl-tech">
+              <span>Banking</span><span>MIS</span><span>Customer Service</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="tl-role">QA Analyst <small>(On Site)</small></h3>
+                <span class="tl-company">Zarai Taraqiati Bank, Head Office</span>
+              </div>
+              <span class="tl-date">Jan 2016 – Jan 2017</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Wrote test cases and analyzed functional areas of the applications.</li>
+              <li>Tested key features of software products and verified proper functioning and quality.</li>
+              <li>Performed manual testing on Agri-loans projects.</li>
+            </ul>
+            <div class="tl-tech">
+              <span>Test Cases</span><span>Manual Testing</span><span>Banking</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Education -->
+      <div class="education-wrap">
+        <h3 class="edu-title">Education &amp; Training</h3>
+        <div class="edu-cards">
+          <div class="edu-card reveal">
+            <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div class="edu-info">
+              <h4>MS in Project Management</h4>
+              <span>COMSATS University Islamabad</span>
+              <span class="edu-date">2018 – 2020</span>
+            </div>
+          </div>
+          <div class="edu-card reveal">
+            <div class="edu-icon"><i class="fas fa-laptop-code"></i></div>
+            <div class="edu-info">
+              <h4>Masters in Information Technology</h4>
+              <span>Quaid-i-Azam University, Islamabad</span>
+              <span class="edu-date">2012 – 2014</span>
+            </div>
+          </div>
+          <div class="edu-card reveal">
+            <div class="edu-icon"><i class="fas fa-robot"></i></div>
+            <div class="edu-info">
+              <h4>Learn AI Tools &amp; Build AI Agents for Software Testing</h4>
+              <span>Professional Training</span>
+              <span class="edu-date">Course</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's <span class="highlight">Connect</span></h2>
+        <p class="section-subtitle">Looking for a QA engineer for your team or product? Let's talk.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:shahbaz.it1991@gmail.com" id="contact-email">shahbaz.it1991@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fab fa-linkedin"></i>
+            <div>
+              <h4>LinkedIn</h4>
+              <a href="https://www.linkedin.com/in/shahbaz-khan-10b220248" id="contact-linkedin" target="_blank" rel="noopener noreferrer">linkedin.com/in/shahbaz-khan-10b220248</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:+923365754209">+92 336 5754209</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Location</h4>
+              <span id="contact-location">Islamabad, Pakistan</span>
+            </div>
+          </div>
+        </div>
+        <!-- Messages are delivered to shahbaz.it1991@gmail.com via FormSubmit (formsubmit.co).
+             The very first submission sends an activation email to that inbox — click "Activate Form" once. -->
+        <form class="contact-form reveal" id="contact-form" action="https://formsubmit.co/ajax/shahbaz.it1991@gmail.com" data-mailto="shahbaz.it1991@gmail.com" method="POST" novalidate>
+          <input type="hidden" name="_template" value="table" />
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="QA Opportunity" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about the role or project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-note">I usually reply within 24 hours.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="footer-logo">
+          <span class="logo-bracket">&lt;</span>
+          <span class="logo-name" id="footer-name">Shahbaz Khan</span>
+          <span class="logo-bracket">/&gt;</span>
+        </a>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/shahbaz-khan-10b220248" id="footer-linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="mailto:shahbaz.it1991@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="QA%20CV%20Updated.pdf" download="Shahbaz_Khan_CV.pdf" aria-label="Download CV"><i class="fas fa-file-arrow-down"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p id="footer-copy">© 2026 Shahbaz Khan. Senior SQA Engineer — Quality is never an accident.</p>
+        <a href="#home" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
